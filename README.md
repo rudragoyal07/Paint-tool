@@ -102,7 +102,7 @@ Use VS Code Live Server for a better development experience.
 **Rudra Goyal**
 
 - GitHub: https://github.com/rudragoyal07
-- LinkedIn: https://www.linkedin.com/in/rudra-goyal/
+- LinkedIn: https://www.linkedin.com/in/rudragoyal07/
 
 ---
 
